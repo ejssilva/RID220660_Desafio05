@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+.header {
+  background-color: #2c2c2c;
+  color: white;
+  padding: 1.5rem 4rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  .logo {
+    display: flex;
+    align-items: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: -15px;
+      top: 5px;
+      width: 12px;
+      height: 12px;
+      background-color: #00D2FF;
+      box-shadow: 12px 0 0 #00D2FF, 0 12px 0 #00D2FF;
+      opacity: 0.8;
+    }
+    
+    .icon {
+      display: none; // Removing the old icon div
+    }
+  }
+
+  nav {
+    display: flex;
+    gap: 1.5rem;
+    margin-left: 2rem;
+
+    a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1.2rem;
+      padding: 0.5rem;
+      border: 1px dotted transparent;
+      
+      &:hover {
+        border-color: rgba(255, 255, 255, 0.5);
+      }
+    }
+  }
+}
+
+.main-content {
+  background-color: white;
+  min-height: calc(100vh - 70px);
+}
+
+.banner {
+  background-color: white;
+  padding: 3rem 0;
+  text-align: center;
+  margin-bottom: 2rem;
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0;
+  }
+}
+
+.content-wrapper {
+  padding: 0 4rem 4rem 4rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.book-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #eee;
+
+  .book-info {
+    h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      color: #666;
+      font-size: 0.9rem;
+    }
+  }
+
+  .book-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+
+    button, a {
+      width: 32px;
+      height: 32px;
+      border-radius: 4px;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: white;
+      text-decoration: none;
+
+      &.btn-edit {
+        background-color: #0000FF;
+      }
+      &.btn-delete {
+        background-color: #FF0000;
+      }
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+  }
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+
+  form {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: left;
+    
+    .form-group {
+      margin-bottom: 1.2rem;
+
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+      }
+
+      input {
+        width: 100%;
+        padding: 0.8rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 1rem;
+        
+        &:disabled {
+          background-color: #f9f9f9;
+        }
+      }
+    }
+
+    .btn-submit {
+      width: 100%;
+      background-color: #0000FF;
+      color: white;
+      border: none;
+      padding: 1rem;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 1rem;
+
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+  }
+}
