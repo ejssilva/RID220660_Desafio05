@@ -11,6 +11,11 @@ const DB_PATH = path.join(__dirname, 'db.json');
 app.use(cors());
 app.use(express.json());
 
+// Welcome route
+app.get('/', (req, res) => {
+  res.send('API Biblioteca Central Online rodando. Use /livros para acessar os dados.');
+});
+
 // Helper to read DB
 const readDB = () => {
   if (!fs.existsSync(DB_PATH)) {
